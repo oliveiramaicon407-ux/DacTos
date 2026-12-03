@@ -2,7 +2,7 @@
 import axios from 'axios'
 
 const api = axios.create({
-  baseURL: import.meta.env.VITE_API_URL || 'http://localhost:8080',
+  baseURL: import.meta.env.VITE_API_URL || 'https://dactos-java-api-fxb8hfb6fddmfhd6.southafricanorth-01.azurewebsites.net',
   headers: {
     'Content-Type': 'application/json'
   }
